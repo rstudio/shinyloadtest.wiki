@@ -1,4 +1,4 @@
-[[/images/auth_flow.png|Authentication sequence diagram]]
+[[/images/auth_flow.svg|Authentication sequence diagram]]
 
 [Sequence diagram](https://bramp.github.io/js-sequence-diagrams/) code:
 ```
