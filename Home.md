@@ -1,1 +1,1 @@
-This wiki is where we'll store implementation notes. User-facing documentation should live in roxygen docs and pkgdown articles.
+This wiki contains implementation notes. User-facing documentation should live in roxygen docs and pkgdown articles.
