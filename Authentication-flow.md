@@ -1,43 +1,40 @@
-[Web sequence diagram](https://bramp.github.io/js-sequence-diagrams/) code:
-```
-Title: record_session() with authentication
 
-participant user
-participant browser
-participant slt
-participant app
+
+[Sequence diagram](http://weidagang.github.io/text-diagram/) code:
+```
+object user browser slt app
 
 slt->app: servedBy() GET app/
 app->slt: HTTP response
 
-Note over slt: Infer server type
+note left of slt: Infer server type
 
 slt->app: isProtected() GET app/
 app->slt: HTTP response
 
-Note over slt: Infer whether protected
+note left of slt: Infer whether protected
 
-slt-->user: Prompt for username
-user-->slt: Provide username
-slt-->user: Prompt for password
-user-->slt: Provide password
+slt->user: Prompt for username
+user->slt: Provide username
+slt->user: Prompt for password
+user->slt: Provide password
 
 slt->app: postLogin() POST
 app->slt: HTTP response
 
-Note over slt: Store cookies from response
+note left of slt: Store cookies from response
 
-slt-->browser: Open localhost:8600
+slt->browser: Open localhost:8600
 browser->slt: GET localhost:8600/
 
-Note over slt: Convert httpuv request to cURL handle
-Note over slt: Overwrite cookie header with stored cookies
+note left of slt: Convert httpuv request to cURL handle
+note left of slt: Overwrite cookie header with stored cookies
 
 slt->app: Get app/
 app->slt: HTTP response
 
-Note over slt: Store new cookies from response
-Note over slt: Convert cURL response to Rook response
+note left of slt: Store new cookies from response
+note left of slt: Convert cURL response to Rook response
 
 slt->browser: HTTP response
 ```
