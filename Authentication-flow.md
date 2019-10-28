@@ -1,3 +1,5 @@
+`shinyloadtest::record_session()` attempts to determine whether or not the target application requires authentication. The following sequence diagram roughly illustrates the interactions that occur when the target application requires authentication.
+
 [[/images/auth_flow.png|Authentication sequence diagram]]
 
 [Sequence diagram](https://bramp.github.io/js-sequence-diagrams/) code:
